@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <title>05 - JavaScript Básico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>JavaScript Básico</h1>
+    <p>Interagir com a página usando botões, textos e cores.</p>
+  </header>
+
+  <main>
+
+    <h2>1. Mostrar uma mensagem</h2>
+    <p>Este botão usa JavaScript para mostrar uma mensagem na página.</p>
+
+    <div class="card">
+      <h3>Mensagem de boas-vindas</h3>
+      <p>Clique no botão para ver a mensagem.</p>
+      <button onclick="mostrarMensagem()">Mostrar mensagem</button>
+      <div class="output" id="mensagem-output"></div>
+    </div>
+
+    <hr>
+
+    <h2>2. Mudar a cor de fundo</h2>
+    <div class="card">
+      <h3>Alterar tema</h3>
+      <button onclick="mudarCor()">Mudar cor</button>
+    </div>
+
+    <hr>
+
+    <h2>3. Contador</h2>
+    <div class="card">
+      <h3>Contador simples</h3>
+      <div class="counter-value" id="contador">0</div>
+      <button class="btn-small" onclick="diminuir()">- 1</button>
+      <button class="btn-small" onclick="aumentar()">+ 1</button>
+    </div>
+
+    <hr>
+
+    <h2>4. Mostrar / esconder texto</h2>
+    <div class="card">
+      <h3>Texto secreto</h3>
+      <p id="texto-secreto">Este é um texto que pode ser escondido e mostrado com JavaScript.</p>
+      <button onclick="alternarTexto()">Mostrar / Esconder</button>
+    </div>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

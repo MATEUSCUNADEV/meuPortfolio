@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>08 - Tabelas em HTML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Projecto 08 – Tabelas em HTML</h1>
+    <p>Aprender a criar, organizar e estilizar tabelas modernas.</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>1. Tabela simples</h2>
+      <p>Exemplo básico de uma tabela com 3 colunas e 3 linhas.</p>
+
+      <table class="tabela">
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Idade</th>
+            <th>País</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>João</td>
+            <td>22</td>
+            <td>Moçambique</td>
+          </tr>
+
+          <tr>
+            <td>Ana</td>
+            <td>19</td>
+            <td>Brasil</td>
+          </tr>
+
+          <tr>
+            <td>Pedro</td>
+            <td>28</td>
+            <td>Portugal</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>2. Tabela com cores alternadas (zebra)</h2>
+      <p>As linhas alternam cores automaticamente usando CSS.</p>
+
+      <table class="tabela zebra">
+        <thead>
+          <tr>
+            <th>Produto</th>
+            <th>Preço</th>
+            <th>Quantidade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Arroz</td>
+            <td>45 MT</td>
+            <td>3</td>
+          </tr>
+
+          <tr>
+            <td>Açúcar</td>
+            <td>30 MT</td>
+            <td>2</td>
+          </tr>
+
+          <tr>
+            <td>Farinha</td>
+            <td>60 MT</td>
+            <td>1</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>3. Tabela com título e rodapé</h2>
+
+      <table class="tabela footer-table">
+        <caption>Tabela de Vendas – Janeiro</caption>
+
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Unidades</th>
+            <th>Valor (MT)</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Pão</td>
+            <td>50</td>
+            <td>500</td>
+          </tr>
+          <tr>
+            <td>Refrigerantes</td>
+            <td>20</td>
+            <td>800</td>
+          </tr>
+          <tr>
+            <td>Sumo</td>
+            <td>15</td>
+            <td>450</td>
+          </tr>
+        </tbody>
+
+        <tfoot>
+          <tr>
+            <td colspan="2"><strong>Total</strong></td>
+            <td><strong>1750 MT</strong></td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2025 — Projecto 08 criado no meu curso de HTML e CSS.
+  </footer>
+
+</body>
+</html>

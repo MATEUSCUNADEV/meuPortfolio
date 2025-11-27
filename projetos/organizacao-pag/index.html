@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <title>06 - Organização da Página</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="logo">Meu<span>Site</span></div>
+
+    <nav class="top-nav">
+      <a href="#">Início</a>
+      <a href="#">Artigos</a>
+      <a href="#">Sobre</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Layout principal -->
+  <div class="layout">
+
+    <!-- Barra lateral -->
+    <aside class="sidebar">
+      <h2>Menu Lateral</h2>
+      <ul>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Perfil</a></li>
+        <li><a href="#">Definições</a></li>
+        <li><a href="#">Sair</a></li>
+      </ul>
+
+     
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main class="content">
+      <section>
+        <h1> Organização da Página</h1>
+        <p>
+          Este exemplo mostra uma página com cabeçalho, menu lateral,
+          conteúdo principal e rodapé, usando HTML semântico.
+        </p>
+      </section>
+
+      <section class="content-section">
+        <h2>Secção principal</h2>
+        <p>
+          Aqui fica o conteúdo principal da página. Pode ser texto, imagens,
+          tabelas, formulários ou qualquer outro tipo de informação.
+        </p>
+        <p>
+          O layout é criado com <strong>header</strong>, <strong>aside</strong>,
+          <strong>main</strong> e <strong>footer</strong>.
+        </p>
+      </section>
+
+      <section class="content-section cards">
+        <article class="card">
+          <h3>Artigo 1</h3>
+          <p>bloco de conteúdo dentro da área principal.</p>
+        </article>
+
+        <article class="card">
+          <h3>Artigo 2</h3>
+          <p>Podemos ter vários “cards” alinhados lado a lado.</p>
+        </article>
+
+        <article class="card">
+          <h3>Artigo 3</h3>
+          <p>O CSS é responsável pela organização visual destes elementos.</p>
+        </article>
+      </section>
+    </main>
+
+  </div>
+
+</body>
+</html>

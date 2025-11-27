@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>03 - Imagens e Links</title>
+</head>
+<body>
+
+  <header>
+    <h1>Imagens e Links</h1>
+    <p>Trabalhar com imagens locais, imagens da internet, links internos e externos.</p>
+  </header>
+
+  <main>
+
+    <h2>1. Imagem local </h2>
+    <p>
+      Esta imagem está guardada na mesma pasta que este ficheiro
+      <code>index.html</code>, com o nome <strong>autocarro.jpg</strong>.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <img src="autocarro.webp" alt="Imagem de um autocarro">
+        <h3>Imagem local</h3>
+      
+        <span class="note">
+          Tag usada: <code>&lt;img src="autocarro.jpg" alt="..."&gt;</code>
+        </span>
+      </div>
+    </div>
+
+    <hr style="margin: 26px 0; border-color:#e5e7eb;">
+
+    <h2>2. Imagem da internet (URL externa)</h2>
+    <p>
+      Também podemos mostrar imagens que estão noutros sites, usando o link (URL)
+      da imagem.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg?auto=compress&cs=tinysrgb&w=800"
+             alt="Estrada com autocarro (imagem externa)">
+        <h3>Imagem externa</h3>
+        <p>
+          Esta imagem vem de um endereço (URL) da internet.
+        </p>
+        <span class="note">
+          src="https://images.pexels.com/..."
+        </span>
+      </div>
+    </div>
+
+    <hr style="margin: 26px 0; border-color:#e5e7eb;">
+
+    <h2>3. Links externos (outros sites)</h2>
+    <p>
+      Um link simples para outro site:
+      <a class="simple-link" href="https://www.google.com" target="_blank">
+        Abrir o Google
+      </a>
+    </p>
+
+
+    <h2 id="sec-interna">4. Links internos (dentro da mesma página)</h2>
+    <p>
+      Podemos criar um link que leva o utilizador para outra parte desta mesma página.
+    </p>
+
+    <p>
+      <a class="simple-link" href="#topo">
+        Voltar ao topo .
+      </a>
+    </p>
+
+    <hr style="margin: 26px 0; border-color:#e5e7eb;">
+
+    <h2>5. Imagem como link</h2>
+    <p>
+      Também é possível transformar uma imagem num link: quando a pessoa clica na imagem,
+      vai para outro site.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <a href="https://www.google.com/maps" target="_blank">
+          <img src="sol.webp"
+               alt="Estrada ao pôr do sol">
+        </a>
+        <h3>Imagem com link</h3>
+        <p>
+          Ao clicar nesta imagem, o utilizador é enviado para o Google Maps
+          numa nova aba.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Botão com link</h3>
+        <p>
+          Este botão é, na verdade, um link (<code>&lt;a&gt;</code>) estilizado com CSS.
+        </p>
+        <a class="btn-link" href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">
+          Ver documentação HTML
+        </a>
+      </div>
+    </div>
+
+  </main>
+</body>
+</html>

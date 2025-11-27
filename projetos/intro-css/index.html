@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>04 - Introdução ao CSS</title>
+
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: #f3f4f6;
+      margin: 0;
+      padding: 0;
+      color: #111827;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ec4899, #8b5cf6);
+      padding: 25px 40px;
+      color: white;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    header p {
+      margin: 6px 0 0;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto 40px;
+      background: white;
+      padding: 26px;
+      border-radius: 14px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    }
+
+    h2 {
+      color: #1f2937;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #4b5563;
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+
+    .example-box {
+      background: #f9fafb;
+      padding: 18px;
+      border-radius: 12px;
+      border-left: 6px solid #8b5cf6;
+      margin-bottom: 20px;
+    }
+
+    /* Estilos específicos */
+    .titulo-colorido {
+      color: #db2777;
+      font-weight: bold;
+    }
+
+    .caixa {
+      background: #e0f2fe;
+      border: 2px solid #38bdf8;
+      padding: 16px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .botao {
+      display: inline-block;
+      padding: 10px 18px;
+      background: linear-gradient(135deg, #6366f1, #22c55e);
+      color: white;
+      border-radius: 999px;
+      font-size: 14px;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(34,197,94,0.45);
+    }
+
+    .botao:hover {
+      opacity: 0.95;
+      transform: translateY(-2px);
+      transition: 0.2s;
+    }
+
+    footer {
+      text-align: center;
+      color: #6b7280;
+      font-size: 13px;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Introdução ao CSS</h1>
+    <p>Aplicar estilos, cores, bordas e formatação usando CSS.</p>
+  </header>
+
+  <main>
+
+    <h2>1. Estilizar textos com CSS</h2>
+    <p>
+      Podemos mudar a cor, tamanho, peso e espaçamento de textos.  
+      Aqui está um exemplo de título estilizado:
+    </p>
+
+    <div class="example-box">
+      <h3 class="titulo-colorido">Este é um título estilizado com CSS </h3>
+      <p>Repara como o CSS permite criar personalidade no design.</p>
+    </div>
+
+    <hr>
+
+    <h2>2. Criar caixas com fundo e bordas</h2>
+    <p>Podemos criar caixas para destacar conteúdo.</p>
+
+    <div class="caixa">
+      Esta é uma caixa estilizada com:  
+      <strong>cor de fundo, borda azul, arredondamento e espaçamento</strong>.
+    </div>
+
+    <div class="caixa">
+      CSS permite criar cartões, layouts, menus e componentes completos.
+    </div>
+
+    <hr>
+
+    <h2>3. Criar botões com CSS</h2>
+    <p>Um link pode ser transformado em botão usando CSS.</p>
+
+    <a class="botao" href="#">Clique Aqui</a>
+
+    <hr>
+
+    <h2>4. Misturar classes diferentes</h2>
+    <p>
+      Podemos aplicar várias classes no mesmo elemento:
+    </p>
+
+    <div class="caixa">
+      <h3 class="titulo-colorido">Caixa com título estilizado</h3>
+      <p>CSS dá-nos esse poder incrível de misturar estilos.</p>
+    </div>
+
+  </main>
+</body>
+</html>

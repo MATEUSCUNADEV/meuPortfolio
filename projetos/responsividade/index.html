@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <title>07 - Página Responsiva</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Go<span>Web</span></div>
+
+    <nav class="nav">
+      <a href="#">Início</a>
+      <a href="#">Serviços</a>
+      <a href="#">Portfólio</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Projecto 07 – Página Responsiva</h1>
+      <p>
+        Este exemplo mostra como o layout se adapta a diferentes tamanhos de ecrã:
+        computador, tablet e telemóvel.
+      </p>
+      <a href="#" class="btn-hero">Saber mais</a>
+    </div>
+    <div class="hero-box">
+      <p>Reduz a largura da janela para veres o layout a mudar 👀</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Cards de conteúdo</h2>
+    <p class="section-sub">
+      Estes cartões ajustam o número de colunas conforme o tamanho do ecrã.
+    </p>
+
+    <div class="cards">
+      <article class="card">
+        <h3>HTML</h3>
+        <p>Estrutura da página, títulos, parágrafos, listas, tabelas, etc.</p>
+      </article>
+
+      <article class="card">
+        <h3>CSS</h3>
+        <p>Estilos, cores, layout, responsividade e design moderno.</p>
+      </article>
+
+      <article class="card">
+        <h3>JavaScript</h3>
+        <p>Interacção, lógica e comportamento dinâmico na página.</p>
+      </article>
+
+      <article class="card">
+        <h3>Boas práticas</h3>
+        <p>Organização de ficheiros, semântica e acessibilidade.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <h2>Layout com duas colunas</h2>
+    <p class="section-sub">
+      Em ecrãs grandes, vês duas colunas. Em ecrãs pequenos, vira uma coluna.
+    </p>
+
+    <div class="two-columns">
+      <div>
+        <h3>Coluna 1</h3>
+        <p>
+          Em desktop, esta coluna aparece ao lado da outra. Em telemóvel, fica em cima.
+        </p>
+      </div>
+      <div>
+        <h3>Coluna 2</h3>
+        <p>
+          Media queries em CSS permitem alterar o layout consoante a largura do ecrã.
+        </p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio – Frontend</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fonte Google (opcional, mas deixa mais moderno) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-logo">Meu<span>Portfólio</span></div>
+    <nav class="nav-links">
+      <a href="#inicio">Início</a>
+      <a href="#projetos">Projectos</a>
+      <a href="#sobre">Sobre mim</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Hero / Início -->
+  <section id="inicio" class="hero">
+    <div class="hero-text">
+      <p class="hero-tag">Desenvolvedor Frontend • Estudante</p>
+      <h1>Construindo a minha jornada na Web</h1>
+      <p class="hero-sub">
+        Este portfólio reúne os projectos que desenvolvi nas aulas de HTML, CSS e JavaScript:
+        desde tags básicas até páginas responsivas completas.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projetos" class="btn btn-primary">Ver Projectos</a>
+        <a href="#sobre" class="btn btn-outline">Saber mais sobre mim</a>
+      </div>
+      <div class="hero-info">
+        <div>
+          <h3>+8</h3>
+          <span>Projectos práticos</span>
+        </div>
+        <div>
+          <h3>HTML • CSS • JS</h3>
+          <span>Fundamentos da web</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-illustration">
+      <div class="hero-card">
+        <div class="hero-circle"></div>
+        <div class="hero-screen">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <div class="hero-code-line w1"></div>
+          <div class="hero-code-line w2"></div>
+          <div class="hero-code-line w3"></div>
+          <div class="hero-code-line w4"></div>
+        </div>
+        <p class="hero-caption">“Cada pequena página é um passo a mais na programação.”</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projectos -->
+  <section id="projetos" class="section">
+    <div class="section-header">
+      <h2>Projectos das Aulas</h2>
+      <p>Uma colecção dos exercícios que fui construindo ao aprender desenvolvimento web.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Cada cartão inteiro é um link -->
+      <a href="projetos/tags-basicas/index.html" target="_blank" class="project-card">
+        <div class="project-icon">🔰</div>
+        <h3>01 - Tags Básicas</h3>
+        <p>
+          Estrutura inicial de uma página HTML com os principais elementos:
+          títulos, parágrafos, quebras de linha e muito mais.
+        </p>
+        <span class="project-tech">HTML</span>
+        <span class="project-link">Ver Projecto</span>
+      </a>
+
+      <a href="projetos/listas/index.html" target="_blank" class="project-card">
+        <div class="project-icon">📋</div>
+        <h3>Listas em HTML</h3>
+        <p>
+          Exploração de listas ordenadas, não ordenadas e listas aninhadas
+          para organização de conteúdos.
+        </p>
+        <span class="project-tech">HTML</span>
+        <span class="project-link">Ver Projecto</span>
+      </a>
+
+      <a href="projetos/imagens-links/index.html" target="_blank" class="project-card">
+        <div class="project-icon">🖼️</div>
+        <h3>Imagens & Links</h3>
+        <p>
+          Página focada em trabalhar com imagens, links internos, externos
+          e navegação entre páginas.
+        </p>
+        <span class="project-tech">HTML • Links</span>
+        <span class="project-link">Ver Projecto</span>
+      </a>
+
+      <a href="projetos/intro-css/index.html" target="_blank" class="project-card">
+        <div class="project-icon">🎨</div>
+        <h3>Introdução ao CSS</h3>
+        <p>
+          Aplicação de estilos, cores, fontes e espaçamentos para transformar
+          um HTML simples numa interface mais agradável.
+        </p>
+        <span class="project-tech">HTML • CSS</span>
+        <span class="project-link">Ver Projecto</span>
+      </a>
+
+      <a href="projetos/javascript/index.html" target="_blank" class="project-card">
+        <div class="project-icon">⚙️</div>
+        <h3>JavaScript Básico</h3>
+        <p>
+          Primeiros scripts em JavaScript, interacção com a página e
+          manipulação de elementos.
+        </p>
+        <span class="project-tech">HTML • JS</span>
+        <span class="project-link">Ver Projecto</span>
+      </a>
+
+      <a href="projetos/organizacao-pag/index.html" target="_blank" class="project-card">
+        <div class="project-icon">📐</div>
+        <h3>Organização da Página</h3>
+        <p>
+          Layout com cabeçalho, conteúdo principal, barra lateral e rodapé,
+          usando boas práticas de estruturação.
+        </p>
+        <span class="project-tech">HTML • CSS</span>
+        <span class="project-link">Ver Projecto</span>
+      </a>
+
+      <a href="projetos/responsividade/index.html" target="_blank" class="project-card">
+        <div class="project-icon">📱</div>
+        <h3>Página Responsiva</h3>
+        <p>
+          Layout que se adapta a diferentes tamanhos de ecrã: telemóvel,
+          tablet e computador.
+        </p>
+        <span class="project-tech">CSS • Media Queries</span>
+        <span class="project-link">Ver Projecto</span>
+      </a>
+
+      <a href="projetos/tabelas/tabela.html" target="_blank" class="project-card">
+        <div class="project-icon">📊</div>
+        <h3>Tabelas em HTML</h3>
+        <p>
+          Criação e estilização de tabelas, cabeçalhos e células para
+          apresentação organizada de dados.
+        </p>
+        <span class="project-tech">HTML • CSS</span>
+        <span class="project-link">Ver Projecto</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Sobre mim -->
+  <section id="sobre" class="section section-alt">
+    <div class="section-header">
+      <h2>Sobre mim</h2>
+      <p>
+        Um pouco sobre quem sou eu e para onde quero crescer na programação.
+      </p>
+    </div>
+
+    <div class="about-grid">
+      <div>
+        <h3>Quem sou</h3>
+        <p>
+          Chamo-me Mateus Cuna sou estudante apaixonado por tecnologia e desenvolvimento web.
+          Este portfólio mostra a minha evolução nas aulas de HTML, CSS e
+          JavaScript, passo a passo, desde os conceitos básicos até páginas mais completas.
+        </p>
+        <p>
+          O meu foco neste momento é dominar bem os fundamentos, para depois
+          avançar para frameworks e outras tecnologias modernas.
+        </p>
+      </div>
+      <div>
+        <h3>Competências que estou a desenvolver</h3>
+        <ul class="skills-list">
+          <li><span>✔</span> Estruturação de páginas com HTML semântico</li>
+          <li><span>✔</span> Estilização com CSS (cores, fontes, layout, flexbox)</li>
+          <li><span>✔</span> Noções de responsividade e mobile first</li>
+          <li><span>✔</span> Primeiros passos com JavaScript</li>
+          <li><span>✔</span> Organização de ficheiros e projectos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="section">
+    <div class="section-header">
+      <h2>Contacto</h2>
+      <p>Se quiseres falar comigo sobre os projectos ou futuras colaborações, podes usar os contactos abaixo.</p>
+    </div>
+
+    <div class="contact-card">
+      <p><strong>Email:</strong> <span>mateuscuna36@gmail.com</span></p>
+      <p><strong>Telefone:</strong> <span>(+258) 84 648 0562</span></p>
+      <p><strong>Github:</strong> <span>MATEUSCUNADEV</span></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 • Portfólio criado por mim com HTML & CSS.</p>
+  </footer>
+
+</body>
+</html>

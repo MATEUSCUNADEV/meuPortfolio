@@ -1,0 +1,140 @@
+/* Estilo geral */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  color: #0f172a;
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  background: linear-gradient(135deg, #1d4ed8, #38bdf8);
+  color: white;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.45);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.logo span {
+  color: #facc15;
+}
+
+.top-nav a {
+  margin-left: 16px;
+  text-decoration: none;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.top-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Layout principal */
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 24px auto 40px;
+  padding: 0 16px;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #0f172a;
+  color: #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.8);
+}
+
+.sidebar h2 {
+  font-size: 18px;
+  margin-top: 0;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.sidebar li {
+  margin-bottom: 8px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #cbd5f5;
+  font-size: 14px;
+}
+
+.sidebar a:hover {
+  color: #facc15;
+}
+
+.sidebar-box {
+  margin-top: 18px;
+  padding: 10px;
+  background: #020617;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+/* Conteúdo principal */
+.content {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+}
+
+.content h1 {
+  margin-top: 0;
+}
+
+.content-section {
+  margin-top: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 18px rgba(148, 163, 184, 0.35);
+}
+
+/* Rodapé */
+.site-footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 13px;
+  color: #6b7280;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Responsivo */
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
